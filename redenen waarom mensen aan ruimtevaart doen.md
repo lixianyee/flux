@@ -1,0 +1,15 @@
+- Technische innovaties
+	- Zonnepanelen & isolatiemateriaal
+- Kennis aarde
+	- Ozongat & Weersvoorspellingen
+- Kennis ruimte
+	- Ontstaan sterren & zwarte gaten
+- Prestige
+	- USA vs USSR
+	- US vs EU vs CHN vs JP vs IND ...
+- Militair
+	- Spionage, controle luchtruim, geleiding raketten
+- Experimenten
+	- Zuivere stoffen maken & mooi gevormde kristallen
+- Grondstoffen
+	- Zeldzame metalen
